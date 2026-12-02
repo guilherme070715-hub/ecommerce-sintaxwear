@@ -1,12 +1,48 @@
 <!doctype html>
 <html lang="pt-BR">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Sintaxwear</title>
-    <link rel="stylesheet" href="css/style.css" />
-  </head>
-  <body>
-    <h1>Sintaxwear</h1>
-  </body>
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sintaxwear</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <header class="header">
+    <a href="/" aria-label="Sintaxwear - página inicial">Sintaxwear</a>
+    <nav aria-label="Navegação principal">
+      <ul>
+        <li><a href="#categorias">Tênis</a></li>
+        <li><a href="#destaques">Destaques</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-label="Destaque principal">
+      <h1 class="hero-title">Sintaxwear</h1>
+    </section>
+
+    <section class="categorias" aria-label="Categorias">
+      <h2 class="categorias-title">Categorias de tênis</h2>
+      <div class="category-grid"></div>
+    </section>
+
+    <section class="destaques" aria-label="Produtos em destaque">
+      <h2 class="destaques-title">Produtos em destaque</h2>
+      <div class="product-grid"></div>
+    </section>
+  </main>
+
+  <footer>
+    <section aria-label="Contato">
+      <h2 class="contato-title">Contato</h2>
+    </section>
+    <nav aria-label="Links do rodapé">
+      <h2>Links úteis</h2>
+    </nav>
+  </footer>
+</body>
+
 </html>
