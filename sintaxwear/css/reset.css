@@ -16,8 +16,6 @@ html {
 
 body {
   min-height: 100vh;
-  line-height: inherit;
-  -webkit-font-smoothing: antialiased;
 }
 
 img,
@@ -25,7 +23,6 @@ picture,
 video,
 canvas,
 svg {
-  display: block;
   max-width: 100%;
 }
 
