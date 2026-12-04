@@ -1,0 +1,8 @@
+.hero{
+    min-height: 100vh;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 80px 10%;
+    background: url("../../../sintaxwear/images/banners/hero.jpg") center /cover no-repeat;
+}
