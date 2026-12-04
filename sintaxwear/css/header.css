@@ -56,35 +56,7 @@
     opacity: 0.7;
 }
 
-.categoria-section{
-    max-width: 350px;
-    color: #fff;
-    text-align: center;
-}
 
 
 
-.hero-buttons {
-    display: flex;
-    justify-content: center;
-    gap: 18px;
-}
 
-.btn-btn-primary {
-    color: #fff;
-    padding: 10px 20px;
-    border: 2px solid #fff;
-    border-radius: 35px;
-    text-decoration: none;
-    width: 150px;
-}
-
-.btn-btn-secondary {
-    color: #6329a2;
-    padding: 10px 20px;
-    border: 2px solid #fff;
-    border-radius: 35px;
-    text-decoration: none;
-    background-color: #fff;
-    width: 150px
-}

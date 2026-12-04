@@ -1,8 +1,63 @@
 .hero{
-    min-height: 100vh;
-    display: flex;
-    justify-content: flex-end;
-    align-items: center;
-    padding: 80px 10%;
+
     background: url("../../../sintaxwear/images/banners/hero.jpg") center /cover no-repeat;
+
+    background-size: cover;
+    height: 700px;
+    position: relative;
+}
+
+.hero-overlay{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 0 4rem;
+}
+
+.categoria-section{
+    max-width: 388px;
+    color: #fff;
+    text-align: center;
+}
+
+.categoria-section h2{
+    font-size: 1.87rem;
+    margin-bottom: 0.5rem;
+    margin: 0 0 0.5rem;
+}
+
+.categoria-subtitle{
+    font-size: 1.25rem;
+    font-weight: 400;
+}
+
+.categoria-title{
+    font-weight: 400;
+}
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+}
+
+.btn-btn-primary {
+    color: #fff;
+    padding: 10px 20px;
+    border: 2px solid #fff;
+    border-radius: 35px;
+    text-decoration: none;
+    width: 150px;
+}
+
+.btn-btn-secondary {
+    color: #6329a2;
+    padding: 10px 20px;
+    border: 2px solid #fff;
+    border-radius: 35px;
+    text-decoration: none;
+    background-color: #fff;
+    width: 150px
 }
