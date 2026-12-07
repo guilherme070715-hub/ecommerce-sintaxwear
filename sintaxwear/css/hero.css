@@ -3,7 +3,7 @@
     background: url("../../../sintaxwear/images/banners/hero.jpg") center /cover no-repeat;
 
     background-size: cover;
-    height: 700px;
+    height: 600px;
     position: relative;
 }
 
@@ -35,6 +35,8 @@
 
 .categoria-title{
     font-weight: 400;
+    line-height: 32px;
+    letter-spacing: 3px;
 }
 
 .hero-buttons {
